@@ -1,4 +1,5 @@
 .about-inner-wrapper {
+  display: flex;
   padding: 50px 50px 100px;
 }
 
@@ -14,18 +15,13 @@
   letter-spacing: -0.02em;
   color: var(--accent-color);
 }
-.ubaut-text {
+.about-texts {
   font-size: 23px;
   color: #1b414b;
 }
-.about-us-description {
+.about-description {
   font-size: 13px;
   line-height: 1.15;
   color: var(--black-text);
   opacity: 0.4;
 }
-width: 360px;
-height: 268px;
-
-width: 1340px;
-height: 675px;
