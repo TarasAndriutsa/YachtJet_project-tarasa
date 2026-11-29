@@ -1,11 +1,11 @@
 :root {
   --white-c: #fbfbfb;
-  --accent-color: #1b414b80;
+  --accent-color: #1b414b;
   --text-opacity-70: rgba(251, 251, 251, 0.7);
   --text-opacity-40: #04030666;
   --black-blue: #0e1823;
   --black-text: #040306;
-  --header-nav-interactive: #1b414b80;
+  --header-nav-interactive: #1b414b;
   --footer-bg: rgba(251, 251, 251, 0.3);
   /*FONT FAMILY*/
   --font-family: 'inter', sans-serif;

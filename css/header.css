@@ -11,4 +11,5 @@
   margin: 0 auto;
   background-color: #fbfbfb;
   transform: translate(-50%);
+  border-radius: 8px;
 }

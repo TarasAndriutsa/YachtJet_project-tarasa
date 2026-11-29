@@ -1,5 +1,6 @@
 .about-inner-wrapper {
   display: flex;
+  justify-content: space-between;
   padding: 50px 50px 100px;
 }
 
@@ -9,19 +10,26 @@
   overflow: hidden;
 }
 .section-title {
-  font-weight: 500;
+  width: 520px;
   font-size: 48px;
   line-height: 1;
   letter-spacing: -0.02em;
   color: var(--accent-color);
+  font-weight: 500;
 }
-.about-texts {
+.about-dd {
   font-size: 23px;
-  color: #1b414b;
+  margin-bottom: 20px;
+  margin-bottom: 20px;
+  color: var(--accent-color);
+  width: 400px;
 }
 .about-description {
-  font-size: 13px;
   line-height: 1.15;
   color: var(--black-text);
   opacity: 0.4;
+  font-size: 13px;
+}
+.about-texts {
+  width: 404px;
 }
